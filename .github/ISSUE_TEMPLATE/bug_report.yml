@@ -1,0 +1,41 @@
+name: Bug Report
+description: Report a crash, rendering issue, server compatibility bug, or mod problem
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Client Build / Version
+      description: Found in the launcher or F3 overlay (e.g. 1.8.9-b45)
+      placeholder: 1.8.9-b45
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      placeholder: Windows 11 x64
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU / Graphics Driver
+      placeholder: NVIDIA RTX 3060 / AMD RX 6600 / Intel Iris Xe
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or Screenshots
+      description: Attach crash logs or screenshots if available.
+    validations:
+      required: false
